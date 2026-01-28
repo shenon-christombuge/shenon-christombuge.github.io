@@ -1,0 +1,568 @@
+/* RESET BASE */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+    background-color: #dbe7f5; 
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: #1f3a8a; 
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* SEZIONI */
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 80px 25px;
+}
+
+/* HOME */
+#home {
+    text-align: center;
+    background-image: url("./londra.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-attachment: fixed;
+    min-height: 100svh;
+}
+
+#home h1 {
+    font-size: 48px;
+    color: #1f3a8a;
+}
+
+#home .hero-text {
+    font-size: 20px;
+    margin: 20px 0 40px;
+    font-family: "Playfair Display", serif;
+    letter-spacing: 0.6px;
+    font-style: italic;
+    text-align: center;
+}
+.hero-line-1,
+.hero-line-2 {
+    display: block;
+}
+
+.hero-line-2 {
+    font-weight: 700;
+    margin-top: 6px;
+}
+
+/* PULSANTI */
+.btn, button {
+    background-color: #e63946;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.btn:hover, button:hover {
+    background-color: #c62836;
+    transform: scale(1.05);
+}
+
+/* TITOLI */
+h2 {
+    color: #1f3a8a;
+    margin-bottom: 20px;
+    font-family: "Playfair Display", serif;
+    letter-spacing: 1px;
+}
+
+h3 {
+    color: #1f3a8a;
+}
+
+/* LISTA CORSI */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: white;
+    margin-bottom: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* FORM CONTATTI */
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #1f3a8a;
+}
+/* NAVBAR MODERNA */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(219, 231, 245, 0.95);
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1f3a8a;
+    font-family: "Playfair Display", serif;
+    letter-spacing: 1px;
+}
+
+.menu a {
+    margin-left: 20px;
+    color: #1f3a8a;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: "Playfair Display", serif;
+    letter-spacing: 0.8px;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* ANIMAZIONE SEZIONI */
+section {
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu {
+        margin-top: 10px;
+    }
+
+    .menu a {
+        display: inline-block;
+        margin: 8px 15px 0 0;
+    }
+
+    #home h1 {
+        font-size: 36px;
+    }
+
+    #home p {
+        font-size: 18px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+}
+/* GRIGLIA CORSI */
+.corsi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* CARD CORSO */
+.corso-card {
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.corso-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.corso-card h3 {
+    color: #1f3a8a;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.livello {
+    color: #e63946;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* PULSANTE PICCOLO */
+.btn.small {
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 20px;
+}
+
+/* RESPONSIVE CORSI */
+@media (max-width: 900px) {
+    .corsi-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* FORM CONTATTI MODERNO */
+.form-group {
+    margin-bottom: 20px;
+}.contact-form {
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;
+    max-width: 500px;
+    width: 100%;              
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #1f3a8a;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1f3a8a;
+    box-shadow: 0 0 0 3px rgba(31, 58, 138, 0.15);
+}
+
+/* FOOTER */
+.footer {
+    background-color: #dbe7f5;
+    color: rgb(12, 12, 12);
+    margin-top: 80px;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: auto;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.footer-content h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-family: "Playfair Display", serif;
+    letter-spacing: 1px;
+}
+
+.footer-content p {
+    margin: 8px 0;
+}
+
+.footer-contacts p {
+    font-weight: 600;
+}
+
+.footer-copy {
+    margin-top: 25px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+/* LAYOUT CONTATTI */
+.contatti-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 40px;
+    align-items: center;
+    justify-items: center; 
+}
+
+.contatti-info h3 {
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVE CONTATTI */
+@media (max-width: 900px) {
+    .contatti-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+/* OVERLAY HOME */
+.home-overlay {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 80px 40px;
+    border-radius: 25px;
+    max-width: 800px;
+}
+
+#home h1 {
+    font-size: 58px;
+    color: white;
+    margin-bottom: 15px;
+    font-family: "Playfair Display", serif;
+    letter-spacing: 1.5px;
+}
+
+#home p {
+    font-size: 22px;
+    margin: 15px 0 35px;
+    color: #f1f1f1;
+}
+/* CENTRATURA PERFETTA HOME */
+.home-overlay {
+    text-align: center;
+}
+/* CHI SIAMO: LAYOUT */
+.chi-siamo-wrapper {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+/* TESTO */
+.chi-siamo-testo p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* FRASE IN EVIDENZA */
+.evidenza {
+    color: #1f3a8a; 
+    font-weight: 700;
+}
+
+/* IMMAGINE */
+.chi-siamo-img img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* RESPONSIVE CHI SIAMO */
+@media (max-width: 900px) {
+    .chi-siamo-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .chi-siamo-img {
+        margin-top: 30px;
+    }
+}
+.logo,
+#home h1,
+.footer-content h3 {
+    text-transform: uppercase;
+}
+/* FOOTER LAYOUT */
+footer {
+    background: rgba(219, 231, 245, 0.95);
+    padding: 60px 10% 20px;
+    color: #1f3a8a;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer-brand h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.footer-tagline {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-style: italic;
+    letter-spacing: 0.6px;
+    margin-top: 5px;
+    color: #0d0d0e
+}
+
+.footer-col h4 {
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.footer-list {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.footer-list li {
+    margin-bottom: 8px;
+    background: none;
+    padding: 0;
+    border-radius: 0;
+}
+
+/* COPYRIGHT */
+.footer-bottom {
+    margin-top: 40px;
+    border-top: 1px solid #c7d2fe;
+    padding-top: 15px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.footer-list li,
+.footer-col p {
+    color: #000;
+}
+/* CONTATTI: SFONDO FULL SCREEN */
+#contatti {
+    background: url("contatti-bg.jpg") no-repeat center center;
+    background-size: cover;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 10%;
+}
+.contatti-overlay {
+    width: 100%;
+    max-width: 1000px;
+}
+#contatti form {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+}
+.contatti-descrizione {
+    color: #222;
+    margin-bottom: 25px;
+}
+/* COOKIE BANNER */
+#cookie-banner {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    color: #1f3a8a;
+    padding: 20px 25px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    display: none;
+    z-index: 9999;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+#cookie-banner p {
+    margin: 0 0 12px;
+    font-size: 15px;
+}
+
+.cookie-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+#accept-cookies,
+#reject-cookies {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#accept-cookies {
+    background: #1f3a8a;
+    color: white;
+}
+
+#accept-cookies:hover {
+    background: #162e6e;
+}
+
+#reject-cookies {
+    background: #e5e7eb;
+    color: #111;
+}
+
+#reject-cookies:hover {
+    background: #d1d5db;
+}

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>English Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+
+    <!-- Barra di navigazione -->
+    <nav class="navbar">
+    <div class="logo">English Hub</div>
+    <div class="menu">
+        <a href="#home">Home</a>
+        <a href="#chi-siamo">Chi siamo</a>
+        <a href="#corsi">Corsi</a>
+        <a href="#contatti">Contatti</a>
+    </div>
+</nav>
+
+    <!-- HOME -->
+<section id="home">
+    <div class="home-overlay">
+        <h1>English Hub</h1>
+        <p class="hero-text">
+    <span class="hero-line-1">
+        Dove l’inglese diventa la chiave per nuove opportunità,
+    </span>
+    <span class="hero-line-2">
+        quando e come vuoi tu.
+    </span>
+</p>
+        
+        <a href="#corsi" class="btn">Scopri i corsi</a>
+    </div>
+</section>
+
+    <hr>
+
+    <!-- CHI SIAMO -->
+<section id="chi-siamo">
+    <h2>Chi siamo</h2>
+
+    <div class="chi-siamo-wrapper">
+
+        <div class="chi-siamo-testo">
+            <p>
+                English Hub nasce da un’idea semplice: l’inglese
+                <span class="evidenza">
+                    non deve essere un ostacolo, ma un’opportunità
+                </span>.
+                Un’opportunità che apre le porte a un mondo sempre più globale.
+            </p>
+
+            <p>
+                Siamo un piccolo team di insegnanti con una solida esperienza
+                nell’insegnamento della lingua inglese. Negli anni abbiamo aiutato
+                decine di studenti a fare rapidi progressi qualunque fosse il loro
+                livello di partenza. Perché attraverso i nostri corsi online, pratici,
+                chiari e flessibili, si impara l’inglese
+                <span class="evidenza">
+                    senza spendere una fortuna, quando e come vuoi tu!
+                </span>
+            </p>
+
+            <p>
+                Offriamo un percorso strutturato che unisce grammatica, ascolto,
+                lessico e comunicazione, pensato per aiutarti a raggiungere
+                i risultati che volevi.
+            </p>
+        </div>
+
+        <div class="chi-siamo-img">
+            <img src="chi-siamo.jpg" alt="Atmosfera inglese">
+        </div>
+
+    </div>
+</section>
+
+    <hr>
+
+    <!-- CORSI -->
+ <section id="corsi">
+    <h2>I nostri corsi</h2>
+
+    <div class="corsi-grid">
+
+        <div class="corso-card">
+            <h3>English Basics</h3>
+            <p class="livello">Livello A1 – A2</p>
+            <p>
+                Il corso ideale per chi desidera imparare l'inglese da zero o
+                per chi lo vuole ripassare partendo dalle basi.
+            </p>
+            <a href="#contatti" class="btn small">Richiedi info</a>
+        </div>
+
+        <div class="corso-card">
+            <h3>Confident English</h3>
+            <p class="livello">Livello B1 – B2</p>
+            <p>
+                Il corso perfetto per chi ha già delle buone basi di inglese
+                e vuole fare un salto di qualità.
+            </p>
+            <a href="#contatti" class="btn small">Richiedi info</a>
+        </div>
+
+        <div class="corso-card">
+            <h3>Fluent English</h3>
+            <p class="livello">Livello C1</p>
+            <p>
+                Per chi ha già un buon livello di inglese e vuole arrivare
+                al livello advanced.
+            </p>
+            <a href="#contatti" class="btn small">Richiedi info</a>
+        </div>
+
+    </div>
+</section>
+
+    <hr>
+
+    <!-- CONTATTI -->
+   <section id="contatti">
+<div class="contatti-overlay">
+    <h2>Contatti</h2>
+
+    <p class="contatti-descrizione">
+        Richiedi maggiori informazioni tramite questo form oppure
+        consulta i nostri contatti.
+    </p>
+
+    <div class="contatti-wrapper">
+
+        <form class="contact-form" id="contactForm">
+            <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" placeholder="Il tuo nome" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="La tua email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="messaggio">Messaggio</label>
+                <textarea id="messaggio" rows="5" placeholder="Scrivi qui il tuo messaggio..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Invia messaggio</button>
+        </form>
+
+    </div>
+</div>
+</section>
+<footer>
+    <div class="footer-container">
+
+        <!-- COLONNA SINISTRA -->
+        <div class="footer-col footer-brand">
+            <h3>English Hub</h3>
+            <p class="footer-tagline">
+                Dove l’inglese diventa la chiave per nuove opportunità,<br>
+                quando e come vuoi tu.
+            </p>
+        </div>
+
+        <!-- COLONNA CENTRALE -->
+        <div class="footer-col">
+            <h4>I nostri corsi</h4>
+            <ul class="footer-list">
+                <li>English Basics</li>
+                <li>Confident English</li>
+                <li>Fluent English</li>
+            </ul>
+        </div>
+
+        <!-- COLONNA DESTRA -->
+        <div class="footer-col">
+            <h4>I nostri contatti</h4>
+            <p>📞 +39 380 154 8021</p>
+            <p>✉️ info@englishhub.it</p>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        © 2026 English Hub. Tutti i diritti riservati.
+    </div>
+</footer>
+<script src="script.js"></script>
+<!-- COOKIE BANNER -->
+<div id="cookie-banner">
+    <p>
+        Questo sito utilizza cookie per migliorare la tua esperienza.
+        Puoi accettarli o rifiutarli.
+    </p>
+
+    <div class="cookie-buttons">
+        <button id="accept-cookies">Accetto</button>
+        <button id="reject-cookies">Rifiuto</button>
+    </div>
+</div>
+
+<script src="cookies.js"></script>
+</body>
+</html>
